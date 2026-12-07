@@ -1,0 +1,10 @@
+import type { Metadata } from "next";
+import { SignUpForm } from "@/components/features/auth/sign-up-form";
+
+export const metadata: Metadata = {
+  title: "Sign up | Lookout",
+};
+
+export default function SignUpPage() {
+  return <SignUpForm />;
+}
